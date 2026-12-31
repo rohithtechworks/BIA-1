@@ -1,0 +1,9 @@
+{
+  "name": "brilliantias-video-gallery",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.750.0"
+  }
+}
